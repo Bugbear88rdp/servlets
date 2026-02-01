@@ -18,7 +18,7 @@ public class PostRepository {
     }
   }
 
-  public Optional<Post> getBuId(long id) {
+  public Optional<Post> getById(long id) {
     synchronized (lock) {
       return posts.stream()
               .filter(p -> p.getId() == id)
