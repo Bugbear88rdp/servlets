@@ -1,5 +1,6 @@
 package ru.netology.controller;
 
+import org.springframework.stereotype.Repository;
 import com.google.gson.Gson;
 import ru.netology.model.Post;
 import ru.netology.service.PostService;
@@ -13,6 +14,7 @@ public class PostController {
   private final PostService service;
 
   public PostController(PostService service) {
+
     this.service = service;
   }
 
